@@ -10,14 +10,14 @@ Rev: 1
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <xs:schema id="MonoAddins"
-    attributeFormDefault="unqualified"
-    elementFormDefault="qualified"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
     targetNamespace="https://github.com/mono/mono-addins/MonoAddins.xsd"
-    xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    attributeFormDefault="unqualified"
+    elementFormDefault="qualified">
   <xs:element name="Addin">
     <xs:complexType>
       <xs:sequence>
-        <xs:element name="Runtime">
+        <xs:element name="Runtime" minOccurs="0">
           <xs:complexType>
             <xs:sequence>
               <xs:element name="Import" maxOccurs="unbounded">
@@ -28,7 +28,7 @@ Rev: 1
             </xs:sequence>
           </xs:complexType>
         </xs:element>
-        <xs:element name="Dependencies">
+        <xs:element name="Dependencies" minOccurs="0" maxOccurs="1">
           <xs:complexType>
             <xs:sequence>
               <xs:element name="Addin" maxOccurs="unbounded">
@@ -40,7 +40,7 @@ Rev: 1
             </xs:sequence>
           </xs:complexType>
         </xs:element>
-        <xs:element name="ExtensionPoint" maxOccurs="unbounded">
+        <xs:element name="ExtensionPoint" minOccurs="0" maxOccurs="unbounded">
           <xs:complexType>
             <xs:sequence>
               <xs:element name="ExtensionNode">
@@ -53,7 +53,7 @@ Rev: 1
             <xs:attribute name="Path" type="xs:string" use="required" />
           </xs:complexType>
         </xs:element>
-        <xs:element name="Extension" maxOccurs="unbounded">
+        <xs:element name="Extension" minOccurs="0" maxOccurs="unbounded">
           <xs:complexType>
             <xs:attribute name="Path" type="xs:string" use="required" />
           </xs:complexType>
