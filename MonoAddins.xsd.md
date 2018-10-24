@@ -9,10 +9,9 @@ More information can be found at Mono.Addins' Description Models [XML Manifest](
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <xs:schema id="MonoAddins"
-    targetNamespace="https://github.com/mono/mono-addins/MonoAddins.xsd"
+    attributeFormDefault="unqualified"
     elementFormDefault="qualified"
-    xmlns="https://github.com/mono/mono-addins/MonoAddins.xsd"
-    xmlns:mstns="https://github.com/mono/mono-addins/MonoAddins.xsd"
+    targetNamespace="https://github.com/mono/mono-addins/MonoAddins.xsd"
     xmlns:xs="http://www.w3.org/2001/XMLSchema">
   <xs:element name="Addin">
     <xs:complexType>
@@ -20,41 +19,33 @@ More information can be found at Mono.Addins' Description Models [XML Manifest](
         <xs:element name="Runtime">
           <xs:complexType>
             <xs:sequence>
-              <xs:element name="Import">
+              <xs:element maxOccurs="unbounded" name="Import">
                 <xs:complexType>
-                  <xs:simpleContent>
-                    <xs:extension base="xs:string">
-                      <xs:attribute type="xs:string" name="Assembly"/>
-                    </xs:extension>
-                  </xs:simpleContent>
+                  <xs:attribute name="Assembly" type="xs:string" use="required" />
                 </xs:complexType>
               </xs:element>
             </xs:sequence>
           </xs:complexType>
         </xs:element>
-        <xs:element name="ExtensionPoint">
+        <xs:element maxOccurs="unbounded" name="ExtensionPoint">
           <xs:complexType>
             <xs:sequence>
               <xs:element name="ExtensionNode">
                 <xs:complexType>
-                  <xs:simpleContent>
-                    <xs:extension base="xs:string">
-                      <xs:attribute type="xs:string" name="Name"/>
-                      <xs:attribute type="xs:string" name="ObjectType"/>
-                    </xs:extension>
-                  </xs:simpleContent>
+                  <xs:attribute name="Name" type="xs:string" use="required" />
+                  <xs:attribute name="ObjectType" type="xs:string" use="required" />
                 </xs:complexType>
               </xs:element>
             </xs:sequence>
-            <xs:attribute type="xs:string" name="Path"/>
+            <xs:attribute name="Path" type="xs:string" use="required" />
           </xs:complexType>
         </xs:element>
       </xs:sequence>
-      <xs:attribute type="xs:string" name="Namespace"/>
-      <xs:attribute type="xs:string" name="Id"/>
-      <xs:attribute type="xs:float" name="Version"/>
-      <xs:attribute type="xs:string" name="IsRoot"/>
-      <xs:attribute type="xs:float" name="CompatVersion"/>
+      <xs:attribute name="Namespace" type="xs:string" use="required" />
+      <xs:attribute name="Id" type="xs:string" use="required" />
+      <xs:attribute name="Version" type="xs:decimal" use="required" />
+      <xs:attribute name="IsRoot" type="xs:boolean" use="required" />
+      <xs:attribute name="CompatVersion" type="xs:decimal" use="required" />
     </xs:complexType>
   </xs:element>
 </xs:schema>
