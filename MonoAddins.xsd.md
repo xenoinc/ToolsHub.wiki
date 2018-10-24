@@ -5,7 +5,7 @@ More information can be found at Mono.Addins' Description Models [XML Manifest](
 * https://www.freeformatter.com/xsd-generator.html
 
 ## MonoAddins.xsd
-Rev: 1
+Rev: 1 - 2018-10-24
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -40,17 +40,25 @@ Rev: 1
             </xs:sequence>
           </xs:complexType>
         </xs:element>
+        <xs:element name="ConditionType" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:attribute name="Id" type="xs:string" use="required" />
+            <xs:attribute name="Type" type="xs:string" use="required" />
+          </xs:complexType>
+        </xs:element>
         <xs:element name="ExtensionPoint" minOccurs="0" maxOccurs="unbounded">
           <xs:complexType>
             <xs:sequence>
               <xs:element name="ExtensionNode">
                 <xs:complexType>
                   <xs:attribute name="Name" type="xs:string" use="required" />
-                  <xs:attribute name="ObjectType" type="xs:string" use="required" />
+                  <xs:attribute name="ObjectType" type="xs:string" use="optional" />
+                  <xs:attribute name="Type" type="xs:string" use="optional" />
                 </xs:complexType>
               </xs:element>
             </xs:sequence>
             <xs:attribute name="Path" type="xs:string" use="required" />
+            <xs:attribute name="Name" type="xs:string" use="optional" />
           </xs:complexType>
         </xs:element>
         <xs:element name="Extension" minOccurs="0" maxOccurs="unbounded">
