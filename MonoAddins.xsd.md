@@ -67,8 +67,8 @@ Rev: 1 - 2018-10-24
           </xs:complexType>
         </xs:element>
       </xs:sequence>
-      <xs:attribute name="Id" type="xs:string" use="required" />
       <xs:attribute name="Namespace" type="xs:string" use="required" />
+      <xs:attribute name="Id" type="xs:string" use="required" />
       <xs:attribute name="Version" type="xs:decimal" use="required" />
       <xs:attribute name="Name" type="xs:string" use="optional" />
       <xs:attribute name="Author" type="xs:string" use="optional" />
