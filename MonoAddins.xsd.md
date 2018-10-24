@@ -1,4 +1,4 @@
-More information can be found at [Mono.Addins' Models Page](https://github.com/mono/mono-addins/wiki/Description-models#xml-manifest)
+More information can be found at Mono.Addins' Description Models [XML Manifest](https://github.com/mono/mono-addins/wiki/Description-models#xml-manifest) page.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
