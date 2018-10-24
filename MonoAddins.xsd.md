@@ -1,3 +1,5 @@
+More information can be found at [Mono.Addins' Models Page](https://github.com/mono/mono-addins/wiki/Description-models#xml-manifest)
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <xs:schema id="MonoAddins"
