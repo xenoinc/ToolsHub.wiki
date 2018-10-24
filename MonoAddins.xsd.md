@@ -40,12 +40,17 @@ More information can be found at Mono.Addins' Description Models [XML Manifest](
             <xs:attribute name="Path" type="xs:string" use="required" />
           </xs:complexType>
         </xs:element>
+        <xs:element maxOccurs="unbounded" name="Extension">
+          <xs:complexType>
+            <xs:attribute name="Path" type="xs:string" use="required" />
+          </xs:complexType>
+        </xs:element>
       </xs:sequence>
-      <xs:attribute name="Namespace" type="xs:string" use="required" />
-      <xs:attribute name="Id" type="xs:string" use="required" />
-      <xs:attribute name="Version" type="xs:decimal" use="required" />
-      <xs:attribute name="IsRoot" type="xs:boolean" use="required" />
-      <xs:attribute name="CompatVersion" type="xs:decimal" use="required" />
+      <xs:attribute name="namespace" type="xs:string" use="required" />
+      <xs:attribute name="id" type="xs:string" use="required" />
+      <xs:attribute name="version" type="xs:decimal" use="required" />
+      <xs:attribute name="isroot" type="xs:boolean" use="required" />
+      <xs:attribute name="compatVersion" type="xs:decimal" use="required" />
     </xs:complexType>
   </xs:element>
 </xs:schema>
