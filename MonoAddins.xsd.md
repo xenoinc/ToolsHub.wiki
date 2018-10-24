@@ -1,4 +1,10 @@
-More information can be found at Mono.Addins' Description Models [XML Manifest](https://github.com/mono/mono-addins/wiki/Description-models#xml-manifest) page.
+More information can be found at Mono.Addins' Description Models [XML Manifest](https://github.com/mono/mono-addins/wiki/Description-models#xml-manifest) page. A request for a standard XSD document has been made on Mono.Addins' project page, [Issue #125](https://github.com/mono/mono-addins/issues/125)
+
+### Generators
+* https://www.liquid-technologies.com/online-xml-to-xsd-converter
+* https://www.freeformatter.com/xsd-generator.html
+
+## MonoAddins.xsd
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
