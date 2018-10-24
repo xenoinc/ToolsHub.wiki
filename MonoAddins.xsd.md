@@ -5,6 +5,7 @@ More information can be found at Mono.Addins' Description Models [XML Manifest](
 * https://www.freeformatter.com/xsd-generator.html
 
 ## MonoAddins.xsd
+Rev: 1
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -19,7 +20,7 @@ More information can be found at Mono.Addins' Description Models [XML Manifest](
         <xs:element name="Runtime">
           <xs:complexType>
             <xs:sequence>
-              <xs:element maxOccurs="unbounded" name="Import">
+              <xs:element name="Import" maxOccurs="unbounded">
                 <xs:complexType>
                   <xs:attribute name="Assembly" type="xs:string" use="required" />
                 </xs:complexType>
@@ -27,7 +28,19 @@ More information can be found at Mono.Addins' Description Models [XML Manifest](
             </xs:sequence>
           </xs:complexType>
         </xs:element>
-        <xs:element maxOccurs="unbounded" name="ExtensionPoint">
+        <xs:element name="Dependencies">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Addin" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:attribute name="Id" type="xs:string" use="required" />
+                  <xs:attribute name="Version" type="xs:decimal" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ExtensionPoint" maxOccurs="unbounded">
           <xs:complexType>
             <xs:sequence>
               <xs:element name="ExtensionNode">
@@ -40,17 +53,22 @@ More information can be found at Mono.Addins' Description Models [XML Manifest](
             <xs:attribute name="Path" type="xs:string" use="required" />
           </xs:complexType>
         </xs:element>
-        <xs:element maxOccurs="unbounded" name="Extension">
+        <xs:element name="Extension" maxOccurs="unbounded">
           <xs:complexType>
             <xs:attribute name="Path" type="xs:string" use="required" />
           </xs:complexType>
         </xs:element>
       </xs:sequence>
-      <xs:attribute name="namespace" type="xs:string" use="required" />
-      <xs:attribute name="id" type="xs:string" use="required" />
-      <xs:attribute name="version" type="xs:decimal" use="required" />
-      <xs:attribute name="isroot" type="xs:boolean" use="required" />
-      <xs:attribute name="compatVersion" type="xs:decimal" use="required" />
+      <xs:attribute name="Id" type="xs:string" use="required" />
+      <xs:attribute name="Namespace" type="xs:string" use="required" />
+      <xs:attribute name="Version" type="xs:decimal" use="required" />
+      <xs:attribute name="Name" type="xs:string" use="optional" />
+      <xs:attribute name="Author" type="xs:string" use="optional" />
+      <xs:attribute name="CompatVersion" type="xs:decimal" use="optional" />
+      <xs:attribute name="Category" type="xs:string" use="optional" />
+      <xs:attribute name="Description" type="xs:string" use="optional" />
+      <xs:attribute name="IsRoot" type="xs:boolean" use="optional" />
+      <xs:attribute name="DefaultEnabled" type="xs:boolean" use="optional" />
     </xs:complexType>
   </xs:element>
 </xs:schema>
