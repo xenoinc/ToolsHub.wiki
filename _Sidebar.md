@@ -4,3 +4,5 @@
 * [[Addin ExtensionPoints]]
 
 **[[Mono.Addins Reference]]**
+
+**[FAQ]]**
