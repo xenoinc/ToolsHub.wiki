@@ -1,4 +1,6 @@
-[[Home]]
+**[[Home]]**
 
-**[[Addin System]]**
-    * [[Addin ExtensionPoints]]
+**[[ToolsHub Architecture]]**
+* [[Addin ExtensionPoints]]
+
+**[[Mono.Addins Reference]]**
