@@ -8,7 +8,9 @@ This project heavily relies on Mono.Addins to extend the system.
 | ``/ToolsHub/Utility`` | _inactive_ | After system is loaded, execute add-on utility or service |
 
 
-## OnStartup
+## OnStartup Add-ins
+
+This ``ExtensionPoint`` is executed immediately upon startup of the ToolsHub app before anything else. Literally, not even the SysTray or Sidebar.
 
 The ``OnStartup`` ExtensionPoint and ``OnStartupAddin`` ExtensionNode are defined by ``ToolsHub.addin.xml`` inside of the main project.
 
@@ -25,3 +27,8 @@ Calling your add-in:
     <OnStartupAddin type="Xeno.ToolsHub.LocalAddins.StartupAddins.SampleStartupAddin" />
   </Extension>
 ```
+
+## Utility Add-ins
+The ``/ToolsHub/Utility`` ExtensionPoint is called after the ToolsHub app has been started and fully initialized.
+
+``UtilityAddin`` references ``AbstractAddin`` which is garbage collected via ``IDisposable``. You can override the ``Dispose(bool disposing)`` method and have access to the property, ``(bool) IsDisposing``
