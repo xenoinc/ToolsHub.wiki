@@ -16,8 +16,8 @@ The ``OnStartup`` ExtensionPoint and ``OnStartupAddin`` ExtensionNode are define
 
 Defining the Extension Point:
 ```xml
-  <ExtensionPoint Path="/ToolsHub/OnStartup">
-    <ExtensionNode Name="OnStartupAddin" ObjectType="Xeno.ToolsHub.ExtensionModel.ApplicationAddin" />
+  <ExtensionPoint path="/ToolsHub/OnStartup">
+    <ExtensionNode name="OnStartupAddin" objectType="Xeno.ToolsHub.ExtensionModel.IOnStartupExtension" />
   </ExtensionPoint>
 ```
 
@@ -32,3 +32,17 @@ Calling your add-in:
 The ``/ToolsHub/Utility`` ExtensionPoint is called after the ToolsHub app has been started and fully initialized.
 
 ``UtilityAddin`` references ``AbstractAddin`` which is garbage collected via ``IDisposable``. You can override the ``Dispose(bool disposing)`` method and have access to the property, ``(bool) IsDisposing``
+
+XML Manifest Definition
+```xml
+  <ExtensionPoint path="/ToolsHub/Utility">
+    <ExtensionNode name="UtilityAddin" objectType="Xeno.ToolsHub.ExtensionModel.UtilityAddin" />
+  </ExtensionPoint>
+```
+
+Calling your add-in:
+```xml
+  <Extension path="/ToolsHub/Utility">
+    <UtilityAddin type="Xeno.ToolsHub.LocalAddins.UtilityAddins.SampleUtilityAddin" />
+  </Extension>
+```
