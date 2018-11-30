@@ -4,6 +4,36 @@ More information can be found on the (Mono.Addins' wiki page)[https://github.com
 
 
 ## Why isn't my add-in discovered?
+
+### Addin XML Case-Sensitivity
+Yes, the XML attributes are case-sensitive.
+
+I've learned this the hard way because I forgot Mono.Addins uses the ``XmlElement``class to obtain its attributes. Reference the ``Mono.Addins.Description.AddinDescription.Read(..)`` method used to read your add-in XML manifests.
+
+GOOD Example:
+```
+<Addin id="ToolsHub"
+       namespace="ToolsHub"
+       version="1.0"
+       isroot="true"
+       compatVersion="1.0">
+  ...
+</Addin>
+```
+
+BAD Example:
+```
+<Addin Id="ToolsHub"
+       Namespace="ToolsHub"
+       Version="1.0"
+       IsRoot="true"
+       CompatVersion="1.0">
+  ...
+</Addin>
+```
+
+
+### Troubleshoot via MAUtil
 Using the ``mautil` (_Mono.Addin Util_) we can see what it's checking for and attempting to load.
 
 Running the following diagnostic command should assist.
