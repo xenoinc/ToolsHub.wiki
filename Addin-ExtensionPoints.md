@@ -4,8 +4,9 @@ This project heavily relies on Mono.Addins to extend the system.
 
 | ExtensionPoint | Status | Description |
 |---|---|---|
-| ``/ToolsHub/OnStartup`` | _active_ | Called when application is starting up but not yet fully initialized. |
-| ``/ToolsHub/Utility`` | _inactive_ | After system is loaded, execute add-on utility or service |
+| ``/ToolsHub/OnStartup`` | _active_ | Called when ToolsHub is starting up but not yet fully initialized. |
+| ``/ToolsHub/SystemTray`` | _active_ | Used to add icons to the ToolsHub's notification icon in the System Tray. |
+| ``/ToolsHub/Utility`` | _active_ | After system is loaded, execute add-on utility or service |
 
 
 ## OnStartup Add-ins
