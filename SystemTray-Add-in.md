@@ -1,4 +1,4 @@
-The SystemTray endpoint is one of our key productivity extension points defined by the path, ``/ToolsHub/SystemTray``. The definition for this can be found in the ``ToolsHub.addin.xml`` manifest file.
+The SystemTray [ExtensionPoint](https://github.com/xenoinc/ToolsHub/wiki/Addin-ExtensionPoints) is one of our key productivity extension points defined by the path, ``/ToolsHub/SystemTray``. The definition for this can be found in the ``ToolsHub.addin.xml`` manifest file.
 
 | Name | Type |
 |---|---|
