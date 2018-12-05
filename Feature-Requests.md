@@ -1,0 +1,21 @@
+Obviously, we want to make this as user-friendly and feature-rich as possible and the ToolsHub team always appreciates your help!  Feel free to request a new feature or make a pull request with the one you made!
+
+## Planned Features
+
+| Name | Version | Description |
+|---|---|---|
+| Sidebar | v0.4 | Sidebar quick launcher |
+| VeraCrypt automount | _TBD_ | Mount your favorite encrypted shares on startup. Preselected drive and password protected friendly so you don't have to worry. |
+
+
+
+## Requested features
+Features here have been requested, but have not yet been planned into the dev cycle.
+
+**Rules:**
+1. Give it a short name and description
+2. Provide a reason why you think its helpful.
+
+| Name | Description |
+|---|---|
+| Music Autopause | Automatically pause music playback when the screen goes to sleep or is locked by the user. Huge leg-up at the coffee shop or office when you walk away. Don't miss a _beat_. |
