@@ -47,3 +47,11 @@ Calling your add-in:
     <UtilityAddin type="Xeno.ToolsHub.LocalAddins.UtilityAddins.SampleUtilityAddin" />
   </Extension>
 ```
+
+# Categories
+This helps categorize what type of add-ins are available on the Preferences and installer pages.
+
+| Name | Description |
+|---|---|
+| ``Tools`` | Application tool add-in |
+| ``Sample``| Example project add-in |
