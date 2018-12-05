@@ -1,6 +1,7 @@
 Obviously, we want to make this as user-friendly and feature-rich as possible and the ToolsHub team always appreciates your help!  Feel free to request a new feature or make a pull request with the one you made!
 
 ## Planned Features
+These features are scheduled to be apart of the project pretty soon
 
 | Name | Version | Description |
 |---|---|---|
