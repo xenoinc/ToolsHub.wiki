@@ -1,9 +1,17 @@
-Add-ins can create their own Preference page - _Options _ - extend the ``PreferencePage`` 
+## Introduction
+ToolsHub add-ins allow you to create your own Preference pages - _Options _ - extend the ``PreferencePage``. Each entry of the extension node creates a new node in the Preference window's TreeView.
 
 ## Interface Parts
+### IPreferencePageExtension
+* **Id** - Add-in ID.
+* **IsModified** - Used to notify the ``OnSave`` method that changes have been made.
+* **Page** - Preference page view (_Windows.Form_).
+* **InitializePage()** - Initializes our Preference page. Accessed via the ``Page`` property.
+* **OnSave()** - Save method called when, OK button is clicked on Preference window.
 
+## Extension Model
 
-## Registering a Preference Page
+### Registering a Preference Page
 The ``PreferencePageAddin`` extension node can be used to register any ``PreferencePageExtension`` abstract class. We have 2 methods for attaching to the preferences window, XML and Assembly code.
 
 **XML Manifest**:
