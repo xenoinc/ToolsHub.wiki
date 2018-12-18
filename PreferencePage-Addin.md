@@ -1,6 +1,11 @@
 ## Introduction
 ToolsHub add-ins allow you to create your own Preference pages - _Options_ - extend the ``PreferencePage``. Each entry of the extension node creates a new node in the Preference window's TreeView.
 
+| Name | Type |
+|---|---|
+| ExtensionPoint Path | ``/ToolsHub/PreferencePage`` |
+| ExtensionNode | ``PreferencePageAddin`` |
+
 ## Interface Parts
 ### IPreferencePageExtension
 * **Id** - Add-in ID.
