@@ -15,14 +15,14 @@ This ``ExtensionPoint`` is executed immediately upon startup of the ToolsHub app
 
 The ``OnStartup`` ExtensionPoint and ``OnStartupAddin`` ExtensionNode are defined by ``ToolsHub.addin.xml`` inside of the main project.
 
-Defining the Extension Point:
+### Defining the Extension Node:
 ```xml
   <ExtensionPoint path="/ToolsHub/OnStartup">
     <ExtensionNode name="OnStartupAddin" objectType="Xeno.ToolsHub.ExtensionModel.IOnStartupExtension" />
   </ExtensionPoint>
 ```
 
-Calling your add-in:
+### Calling your add-in:
 ```xml
   <Extension path="/ToolsHub/OnStartup">
     <OnStartupAddin type="Xeno.ToolsHub.LocalAddins.StartupAddins.SampleStartupAddin" />
