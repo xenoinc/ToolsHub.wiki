@@ -20,3 +20,4 @@ Features here have been requested, but have not yet been planned into the dev cy
 | Name | Description |
 |---|---|
 | Music Auto-pause | Automatically pause music playback when the screen goes to sleep or is locked by the user. Huge leg-up at the coffee shop or office when you walk away. Don't miss a _beat_. <br /> Detect: screen saver via WM_SYSCOMMAND & SC_SCREENSAVE. And, [locked screen](https://stackoverflow.com/questions/44980/programmatically-determine-a-duration-of-a-locked-workstation) |
+| [Pomodoro Timer](https://github.com/xenoinc/Pomodoro) | Love the [pomodoro technique](https://github.com/xenoinc/Pomodoro/wiki/Pomodoro-Technique)? Kick it off directly from here! |
