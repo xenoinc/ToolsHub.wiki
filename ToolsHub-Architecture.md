@@ -1,1 +1,0 @@
-ToolsHub is extendable via add-ins using Mono.Addins. So, why Mono.Addins and not some lightweight custom code? Simply put, I wanted to pay homage to the project and all it's Mono glory.  Thank you ~Ximian~, er.. Xamarin!
