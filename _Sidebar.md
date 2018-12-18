@@ -1,9 +1,11 @@
 1. **[[Home]]**
 2. **[[ToolsHub Architecture]]**
+    * [[Mono.Addins Reference]]
     * [[Saving Preferences]]
 3. [[Addin ExtensionPoints]]
     1. [[SystemTray Addin]]
     2. [[Preference Page]]
-4. **[[Mono.Addins Reference]]**
+4. **Design Docs**
+    * [[Preferences Saving Strategy]]
 5. **[[Feature Requests]]**
 6. **[[FAQ]]**
