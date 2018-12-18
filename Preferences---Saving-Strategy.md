@@ -16,4 +16,8 @@ We can go several routes for saving methods. We may also need a stronger GUID fo
     * **CON:** - How do you clean up dead items?
     * **CON:** - All items will be re-written constantly
 3. Use SQLite to manage everything in the same manner as the JSON file.
+    * **PRO:** - Fast, clean, efficient!
+    * **CON:** - Another dependency and project bloat
 4. Use an INI file where the Keys are you add-in id or GUID.
+    * **CON:** Same issues as JSON files
+    * **CON:** What's the data-cap and doesn't support multi-line data?
