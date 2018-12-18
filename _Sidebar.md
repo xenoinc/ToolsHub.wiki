@@ -1,5 +1,5 @@
 1. **[[Home]]**
-2. **[[ToolsHub Architecture]]**
+2. **ToolsHub Architecture**
     * [[Mono.Addins Reference]]
     * [[MonoAddins.xsd]]
     * [[Saving Preferences]]
