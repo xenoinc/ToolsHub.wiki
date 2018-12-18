@@ -10,6 +10,12 @@ ToolsHub add-ins allow you to create your own Preference pages - _Options_ - ext
 * **InitializePage()** - Initializes our Preference page. Accessed via the ``Page`` property.
 * **OnSave()** - Save method called when, OK button is clicked on Preference window.
 
+### IPreferencePageForm (optional)
+When creating a PreferencePage form it's recommended for you to use the ``IPreferencePageForm``. This helps us adhere to keeping a commonality between our add-ins and naming conventions.
+
+* **IsModified** - Tells our extension node that we have modified data that needs saved.
+* **OnSave()** - Triggered when save is called from our extension node.
+
 ## Extension Model
 
 ### Registering a Preference Page
