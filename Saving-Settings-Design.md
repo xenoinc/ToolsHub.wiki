@@ -7,6 +7,21 @@ We can go several routes for saving methods. We may also need a stronger GUID fo
     * **PRO:** - Only that file will be modified when a page is saved.
     * **CON:** - Too many files to maintain - _creation/cleanup/duplicates_.
     * **CON:** - Needs a file naming strategy
+```json
+[
+  AddinId = "GUID-HERE"
+  [
+    {
+      Key = "LaunchOnStartup",
+      Value = true
+    },
+    {
+      Key = "PlainText",
+      Value = "Hello developer!"
+    }
+  ]
+]
+```
 2. Have one massive JSON file for all with the following sub-items.
     * Subitems:
         * _Id_ - Add-in's Id.
