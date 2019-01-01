@@ -1,6 +1,6 @@
 
 # Mono.Addins
-More information can be found on the (Mono.Addins' wiki page)[https://github.com/mono/mono-addins/wiki].
+More information can be found on the [Mono.Addins' wiki page](https://github.com/mono/mono-addins/wiki).
 
 
 ## Why isn't my add-in discovered?
