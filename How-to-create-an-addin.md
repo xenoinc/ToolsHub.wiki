@@ -8,7 +8,7 @@ We'll be taking apart a basic Pomodoro Timer project extends the [[SystemTray]] 
     1. Mono.Addins.Addin
     2. Mono.Addins.AddinDependency
 3. SystemTray ExtensionPoint
-3. Preferences ExtensionPoint
+4. Preferences ExtensionPoint
    1. Preference Form
 
 
