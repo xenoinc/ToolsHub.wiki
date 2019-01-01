@@ -1,6 +1,9 @@
 # Design Proposals
 We can go several routes for saving methods. We may also need a stronger GUID for our add-ins outside of the Mono.Addin's generated Id.
 
+## Candidate
+We're going with Option 2 (_for now_) which uses a single JSON file ``ToolsHub.db``.
+
 ## Proposed Saving Methods
 1. Create a JSON file for each add-in, using the add-in's ID as the root file name.
     * **PRO:** This provides us the ability to separate into smaller chunks for quicker save/load times.
@@ -15,21 +18,22 @@ We can go several routes for saving methods. We may also need a stronger GUID fo
     * **PRO:** - Load once, it's in memory
     * **CON:** - How do you clean up dead items?
     * **CON:** - All items will be re-written constantly
-```json
-{
-  "Settings": [
+```js
+[
   {
-    AddinGuid: "GUID-HERE"
-    {
-    {
-      Key = "LaunchOnStartup",
-      Value = true
-    },
-    {
-      Key = "PlainText",
-      Value = "Hello developer!"
+    "Id": "ShortcutsAddin",
+    "Items": {
+      "ShortcutItems": "W3siVGl0bGUiOiJDLURyaXZlIiwiVGFyZ2V0IjoiQzpcXCJ9LHsiVGl0bGUiOiJELURyaXZlIiwiVGFyZ2V0IjoiRDpcXCJ9XQ=="
     }
-  ]
+  },
+  {
+    "Id": "PomodoroTimer",
+    "Items": {
+      "Duration": "25",
+      "BreakShort": "5",
+      "BreakLong": "10"
+    }
+  }
 ]
 ```
 3. Use SQLite to manage everything in the same manner as the JSON file.
