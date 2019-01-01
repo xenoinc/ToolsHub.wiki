@@ -6,7 +6,9 @@
 3. [[Addin ExtensionPoints]]
     1. [[SystemTray Addin]]
     2. [[PreferencePage Addin]]
-4. **Design Docs**
+4. **Creating an Add-in**
+    * [[How to create an addin]]
+5. **Design Docs**
     * [[Saving Settings Design]]
-5. **[[Feature Requests]]**
-6. **[[FAQ]]**
+6. **[[Feature Requests]]**
+7. **[[FAQ]]**
