@@ -2,6 +2,14 @@ In this example, we'll focus on defining our add-in via assembly versus an XML-m
 
 We'll be taking apart a basic Pomodoro Timer project extends the [[SystemTray]] and [[PropertiesPage]] extension points.
 
+## Table of Contents
+1. Getting Started
+2. Defining your Add-in
+    1. Mono.Addins.Addin
+    2. Mono.Addins.AddinDependency
+3. SystemTray ExtensionPoint
+3. Preferences ExtensionPoint
+
 ## Getting Started
 1. Check-out the ToolsHub project and compile the code
 2. In the ``Addons`` folder, create a new ``Class Library (.NET Framework)``. Here we'll be naming ours ``PomodoroAddin``.
@@ -44,3 +52,81 @@ Required:
 The only time you'll modify this is if the base version of ToolsHub changes and your add-in needs to support a higher framework version.  Currently, we're using ``0.3``
 
 ## SystemTray ExtensionPoint
+Create another class called, ``SysTrayHandler.cs``
+```cs
+namespace PomodoroAddin.Handlers
+{
+  using System.Collections.Generic;
+  using System.Windows.Forms;
+  using Xeno.ToolsHub.ExtensionModel;
+
+  [Mono.Addins.Extension(
+    NodeName = ExtensionName.SysTrayAddin,
+    Path = ExtensionPath.SystemTray)]
+  public class SysTrayHandler : Xeno.ToolsHub.ExtensionModel.SystemTray.SysTrayAddin
+  {
+    private PomodoroManager _pomodoro;
+
+    public SysTrayHandler()
+    {
+      _pomodoro = new PomodoroManager();
+      this.IsInitialized = true;
+    }
+
+    public override bool IsInitialized { get; }
+
+    public override void Initialize()
+    {
+    }
+
+    public override List<MenuItem> MenuItems()
+    {
+      return _pomodoro.MenuItems;
+    }
+  }
+}
+```
+
+## Preferences ExtensionPoint
+Create a class called, ``PreferenceHandler``
+
+```cs
+namespace PomodoroAddin.Handlers
+{
+  using System.Windows.Forms;
+  using PomodoroAddin.Views;
+  using Xeno.ToolsHub.ExtensionModel;
+
+  [Mono.Addins.Extension(
+    NodeName = ExtensionName.PreferencePageAddin,
+    Path = ExtensionPath.PreferencePage)]
+  public class PreferenceHandler : IPreferencePageExtension
+  {
+    private PreferencePage _page;
+
+    public string Id { get; set; }
+
+    public bool IsModified => _page.IsModified;
+
+    public Form Page => _page;
+
+    public string Title { get { return "Pomodoro"; } }
+
+    public void InitializePage()
+    {
+      _page = new PreferencePage();
+    }
+
+    public void OnSave()
+    {
+      _page.OnSave();
+    }
+  }
+}
+```
+
+### Preference Form
+Create a Windows Form called, ``PreferencePage`` which uses the interface, ``IPreferencePageForm``
+
+The ``IPreferencePageForm`` interface - though not required - makes sure that you don't forget anything when starting off.
+
